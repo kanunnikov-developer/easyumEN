@@ -1,0 +1,501 @@
+.container {
+	display: flex;
+	gap: 50px;
+	width: 100%;
+}
+
+.leftColumn {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	max-width: 400px;
+}
+
+.rightColumn {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+}
+
+.headerBlock {
+	margin-bottom: 30px;
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 20px;
+}
+
+.closeButton_mobile{
+	display: none;
+}
+
+.courseTitle {
+	font-size: 36px;
+	font-weight: 700;
+	margin-bottom: 10px;
+}
+
+.tariffText {
+	font-size: 18px;
+	font-weight: 500;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.textInput {
+	width: 100%;
+	padding: 15px 20px;
+	border: 1px solid var(--border-color);
+	border-radius: 15px;
+	font-size: 16px;
+	box-sizing: border-box;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.textInput:focus {
+	border-color: var(--accent-color);
+	outline: none;
+}
+.textInput::placeholder {
+  color: var(--placeholder-color);
+}
+
+.consentBlock {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	margin-bottom: 20px;
+	margin-top: 15px;
+}
+
+.submitButton {
+	background-color: var(--accent-color);
+	border: 1px solid var(--accent-color);
+	color: var(--white-color);
+	padding: 19px 40px;
+	border-radius: 16px;
+	font-family: inherit;
+	font-size: 16px;
+	font-weight: 400;
+	cursor: pointer;
+	transition: background-color 0.2s;
+	width: 100%;
+}
+.submitButton:hover:not(:disabled) {
+	background: none;
+	border: 1px solid var(--accent-color);
+	color: var(--accent-color);
+}
+.submitButton:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+/* Правая часть */
+
+.rightHeader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 15px;
+}
+.rightHeader h3 {
+	font-size: 20px;
+	font-weight: 700;
+}
+
+.closeButton {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.closeButton svg {
+    transition: transform 0.2s ease;
+}
+.closeButton:hover svg {
+    transform: rotate(90deg);
+}
+
+/* Планы */
+
+.plans {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.planCard {
+	display: flex;
+	align-items: center;
+	padding: 25px 20px;
+	border: 1px solid #e5e7eb;
+	border-radius: 20px;
+	cursor: pointer;
+	transition: all 0.2s;
+	background: #fff;
+}
+.planCard:hover {
+    border-color: #d1d5db;
+}
+.planCard.selected {
+	border-color: var(--accent-color);
+	background: #F2F7FF;
+}
+
+.radioWrapper {
+	position: relative;
+	width: 16px;
+	height: 16px;
+	margin-right: 15px;
+	flex-shrink: 0;
+}
+.radioInput {
+	position: absolute;
+	opacity: 0;
+	cursor: pointer;
+}
+.radioCustom {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	border: 1px solid #d1d5db;
+	background: #fff;
+  box-sizing: border-box;
+}
+.planCard.selected .radioCustom {
+	border-color: var(--accent-color);
+}
+.planCard.selected .radioCustom::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	background: var(--accent-color);
+}
+
+.planContent {
+	flex: 1;
+}
+
+.planTitle {
+	font-size: 18px;
+	font-weight: 700;
+	margin-bottom: 5px;
+  color: var(--text-color);
+}
+.planDesc {
+	font-size: 15px;
+	color: #747474;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.tbank{
+	margin-top: 2px;}
+.planPrice {
+	font-weight: 700;
+	font-size: 18px;
+	white-space: nowrap;
+  color: var(--text-color);
+}
+
+.planPriceCol {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+}
+.planPriceStr {
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--text-color);;
+}
+.planSubPrice {
+    font-size: 14px;
+    color: #747474;
+    margin-top: 5px;
+}
+.badgePopular {
+    font-size: 12px;
+    background: var(--accent-color);
+    color: white;
+    padding: 3px 10px 5px 10px;
+    border-radius: 12px;
+    margin-top: 4px;
+}
+
+/* TBank Card Additions */
+/* .tbankCardMain {
+	flex-direction: column;
+	align-items: stretch;
+}
+
+.tbankTopRow {
+	display: flex;
+	align-items: center;
+	width: 100%;
+}
+
+.badgePopularBlue {
+	font-size: 10px;
+	background: var(--accent-color);
+	color: white;
+	padding: 3px 10px 5px 10px;
+	border-radius: 12px;
+	margin-top: 4px;
+}
+
+.tbankExpanded {
+	margin-top: 20px;
+	padding-top: 20px;
+	border-top: 1px solid #d1d5db;
+	width: 100%;
+}
+
+.tbankExpandedHeader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+	font-size: 14px;
+}
+
+.tbankExpandedTitle {
+	font-weight: 700;
+	color: var(--text-color);
+}
+
+.tbankExpandedPrice {
+	font-weight: 700;
+	color: var(--text-color);
+}
+
+.tbankExpandedBlue {
+	color: var(--accent-color);
+}
+
+.sliderWrapper {
+	position: relative;
+	width: 100%;
+	margin-bottom: 10px;
+}
+
+.slider {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 100%;
+	height: 4px;
+	border-radius: 2px;
+	background: #e5e7eb;
+	background-image: linear-gradient(#3b82f6, #3b82f6);
+	background-repeat: no-repeat;
+	outline: none;
+	cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	height: 16px;
+	width: 16px;
+	border-radius: 50%;
+	background: var(--accent-color);
+	cursor: pointer;
+	border: none;
+	transition: transform 0.15s ease-in-out;
+}
+
+.slider::-webkit-slider-thumb:hover {
+	transform: scale(1.1);
+}
+
+.slider::-moz-range-thumb {
+	height: 16px;
+	width: 16px;
+	border-radius: 50%;
+	background: var(--accent-color);
+	cursor: pointer;
+	border: none;
+	transition: transform 0.15s ease-in-out;
+}
+
+.slider::-moz-range-thumb:hover {
+	transform: scale(1.1);
+}
+
+.sliderLabels {
+	display: flex;
+	justify-content: space-between;
+	font-size: 12px;
+	color: #9ca3af;
+} */
+
+.errorServer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 10px;
+	padding: 15px 20px;
+	background: #fff9f9;
+	color: var(--red-color);
+	border: 1px solid var(--red-color);
+	border-radius: 15px;
+	font-size: 15px;
+}
+
+.buttonServerSupport{
+	background-color: var(--accent-color);
+	border: 1px solid var(--accent-color);
+	color: var(--white-color);
+	padding: 10px 20px;
+	border-radius: 10px;
+	text-decoration: none;
+	transition: all 0.2s ease;
+	}
+
+	.buttonServerSupport:hover{
+		background: none;
+		color: var(--accent-color);
+	}
+
+	.submitButtonMobile{
+		display: none;
+	}
+
+	@media (max-width: 430px) {
+
+	.pdBlock{
+		font-size: 9px !important;
+	}
+
+	.container {
+		flex-direction: column;
+		gap: 0px;
+	}
+
+	.headerBlock {
+		margin-bottom: 20px;
+	}
+
+	.closeButton_mobile {
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.closeButton_mobile svg {
+    transition: transform 0.2s ease;
+}
+.closeButton_mobile:hover svg {
+    transform: rotate(90deg);
+}
+
+	.courseTitle {
+		font-size: 24px;
+		margin-bottom: 10px;
+	}
+
+	.inputGroup {
+		gap: 10px;
+	}
+
+	.closeButton {
+		display: none;
+	}
+
+	.rightHeader {
+	margin-bottom: 16px;
+}
+	.rightHeader h3 {
+	font-size: 16px;
+}
+
+	.plans {
+		display: flex;
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.planCard {
+		padding: 15px;
+		border-radius: 15px;
+	}
+
+	.radioWrapper {
+		margin-right: 12px;
+	}
+
+	.planTitle {
+		font-size: 12px;
+		margin-bottom: 0px;
+	}
+	
+	.planDesc {
+		display: none;
+	}
+
+	.planPrice {
+		font-size: 14px;
+		margin-left: 10px;
+	}
+
+	.planPriceStr {
+			font-size: 14px;
+	}
+	.planSubPrice {
+			font-size: 10px;
+	}
+	.badgePopular {
+			display: none;
+	}
+
+	.submitButton{
+		display: none;
+	}
+
+	.submitButtonMobile{
+		display: block;
+		margin-top: 10px;
+	}
+
+	.submitButtonMobile {
+		background-color: var(--accent-color);
+		border: 1px solid var(--accent-color);
+		color: var(--white-color);
+		padding: 19px 40px;
+		border-radius: 16px;
+		font-family: inherit;
+		font-size: 16px;
+		font-weight: 400;
+		cursor: pointer;
+		transition: background-color 0.2s;
+		width: 100%;
+	}
+	.submitButtonMobile:hover:not(:disabled) {
+		background: none;
+		border: 1px solid var(--accent-color);
+		color: var(--accent-color);
+	}
+	.submitButtonMobile:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+}

@@ -1,0 +1,97 @@
+.suitable {
+	margin-top: 150px;
+}
+
+.group {
+	margin-top: 50px;
+	display: grid;
+	gap: 30px;
+}
+
+/* Если всего 3 элемента */
+.group:has(> :nth-child(1):nth-last-child(3)) {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+/* Если больше 3 элементов */
+.group:has(> :nth-child(4)) {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.item {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	text-align: center;
+}
+
+.text {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 15px;
+}
+
+.title {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	font-size: 20px;
+	font-weight: 700;
+	width: 200px;
+}
+
+.description {
+	font-size: 15px;
+}
+
+@media screen and (max-width: 430px) {
+	.suitable {
+		margin-top: 100px;
+	}
+
+	.group {
+		margin-top: 50px;
+		display: grid;
+		gap: 35px;
+	}
+
+	/* Если всего 3 элемента */
+	.group:has(> :nth-child(1):nth-last-child(3)) {
+		grid-template-columns: repeat(1, 1fr);
+	}
+
+	/* Если больше 3 элементов */
+	.group:has(> :nth-child(4)) {
+		grid-template-columns: repeat(1, 1fr);
+	}
+
+	.item {
+		display: flex;
+		flex-direction: row;
+		gap: 20px;
+		text-align: left;
+	}
+
+	.text {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		gap: 10px;
+	}
+
+	.title {
+		justify-content: flex-start;
+		min-height: 0px;
+		width: 100%;
+	}
+
+	.image,
+	.img {
+		width: 120px;
+		height: 120px;
+	}
+}

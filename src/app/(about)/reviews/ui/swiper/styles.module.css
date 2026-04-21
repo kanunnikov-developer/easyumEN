@@ -1,0 +1,39 @@
+.wrapper {
+	position: relative;
+}
+
+.image {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* General arrow styles */
+.prev,
+.next {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 10;
+
+	background: none;
+	border: none;
+	cursor: pointer;
+	padding: 0;
+}
+
+/* Left arrow */
+.prev {
+	left: -80px; /* adjust indentation */
+}
+
+/* Right arrow */
+.next {
+	right: -80px;
+}
+
+.prev img,
+.next img {
+	width: 40px;
+	height: 40px;
+}

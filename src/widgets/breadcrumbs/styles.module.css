@@ -1,0 +1,38 @@
+.breadcrumbs {
+	margin-top: 150px;
+	margin-bottom: 40px;
+	font-size: 13px;
+	color: var(--text-color);
+}
+
+.link {
+	text-decoration: none;
+	transition: all 0.2s ease-in;
+}
+
+.link:hover {
+	color: var(--accent-color);
+}
+
+.current {
+	color: #525252;
+	opacity: 50%;
+	font-weight: 500;
+}
+
+.separator {
+	margin: 0 0.5rem;
+	color: #a8a8a8;
+}
+
+@media screen and (max-width: 430px) {
+	.breadcrumbs {
+		margin-top: 100px;
+		margin-bottom: 24px;
+		font-size: 10px;
+	}
+
+	.separator {
+		margin: 0 0.2rem;
+	}
+}

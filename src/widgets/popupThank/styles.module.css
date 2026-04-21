@@ -1,0 +1,56 @@
+.modalOverlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 10003;
+}
+
+.modal {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	color: var(--white-color);
+	background: var(--accent-color);
+	padding: 60px 120px;
+	border-radius: 25px;
+	text-align: center;
+}
+
+.modal p {
+	font-size: 100px;
+	font-weight: 900;
+	text-transform: uppercase;
+	margin-bottom: 10px;
+}
+
+.modalImage img {
+	width: 400px;
+	height: 400px;
+	padding-right: 70px;
+}
+
+@media (max-width: 430px) {
+
+	.modal {
+		width: 90%;
+		padding: 30px 60px;
+		border-radius: 25px;
+		text-align: center;
+	}
+
+	.modal p {
+		font-size: 52px;
+		text-transform: uppercase;
+		margin-bottom: 10px;
+	}
+
+	.modalImage img {
+		width: 200px;
+		height: 200px;
+		padding-right: 20px;
+	}
+}

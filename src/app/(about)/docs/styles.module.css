@@ -1,0 +1,179 @@
+.page {
+	margin-bottom: 200px;
+}
+
+.content {
+	margin-top: 50px;
+	display: flex;
+}
+
+.left {
+	width: 350px;
+}
+
+.content h6 {
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.p {
+	margin-top: 10px;
+	font-size: 14px;
+	color: var(--text-color);
+}
+
+.oferta,
+.politico {
+	padding: 20px 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border-radius: 15px;
+	border-top-right-radius: 0px;
+	border-bottom-right-radius: 0px;
+	background: none;
+	min-height: 125px;
+	cursor: pointer;
+	transition: background 0.3s ease;
+}
+
+.accent {
+	background: var(--white-color);
+}
+
+/* ===== Right Side ===== */
+
+.right {
+	font-size: 16px;
+	padding: 50px;
+	height: 700px;
+	background: var(--white-color);
+	width: calc(100% - 350px);
+	border-radius: 15px;
+	border-top-left-radius: 0px;
+	position: relative;
+	overflow-y: auto;
+}
+
+/* Wrapper for animation */
+.contentWrapper {
+	position: relative;
+}
+
+/* General content style */
+.content__text {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	opacity: 0;
+	display: none; /* Hide from layout when not active */
+	transform: translateY(15px);
+	transition:
+		opacity 0.3s ease,
+		transform 0.3s ease;
+}
+
+/* Active block */
+.active {
+	display: block; /* Show in layout when active */
+	position: relative;
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.header {
+	text-align: center;
+}
+
+.header__title {
+	font-size: 24px;
+	margin-bottom: 5px;
+	font-weight: 700;
+}
+
+.date {
+	margin-top: 15px;
+	text-align: right;
+}
+
+.sectionDoc_title {
+	margin-top: 20px;
+	text-align: center;
+	font-size: 18px;
+	font-weight: 500;
+}
+
+.sectionDoc_decsription {
+	margin-top: 20px;
+}
+
+@media screen and (max-width: 430px) {
+	.page {
+		margin-bottom: 100px;
+	}
+
+	.content {
+		margin-top: 30px;
+		flex-direction: column;
+	}
+
+	.left {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+	}
+
+	.content h6 {
+		font-size: 18px;
+	}
+
+	.content p {
+		font-size: 16px;
+	}
+
+	.oferta,
+	.politico {
+		border: 1px solid var(--white-color);
+		padding: 30px 30px;
+		border-top-right-radius: 15px;
+		border-bottom-right-radius: 15px;
+		min-height: 80px;
+	}
+
+	.accent {
+		background: var(--white-color);
+		border: 1px solid var(--accent-color);
+	}
+
+	/* ===== Right Side ===== */
+
+	.right {
+		margin-top: 30px;
+		padding: 30px;
+		width: 100%;
+		min-height: 500px;
+		border-top-left-radius: 15px;
+	}
+
+	/* General content style */
+	.content__text {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		opacity: 0;
+		transform: translateY(15px);
+		transition:
+			opacity 0.3s ease,
+			transform 0.3s ease;
+	}
+
+	/* Active block */
+	.active {
+		position: relative;
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
